@@ -1,0 +1,11 @@
+There are still a lot of features needed before I consider this project to be 'complete'. 
+
+In order of importance (the top being most important), these are the features planned to be added next:
+
+- Weapon attachments (held items, impaled weapons, etc.)
+- Clothing tints on clothing that supports it
+- Easy ability to duplicate the rig in the same scene
+- Clothing damage (holes, patches)
+- Cleanup the UI and the script
+- Animation retargeting (applying vanilla animations onto the control rig)
+- Ragdolls?
