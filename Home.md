@@ -14,4 +14,4 @@ This rig has two main purposes:
 * Creating animations for Project Zomboid mods
 * Creating renders for Project Zomboid content
 
-For those who only care about game animations, you can avoid the features relating to the character model and rendering completely.
+For those who only care about game animations, you can ignore the features relating to the character model and rendering completely.
