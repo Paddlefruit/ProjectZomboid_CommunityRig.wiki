@@ -2,6 +2,7 @@
 # [[Animation]]
 - [[Head Rotation]]
 - [[Inverse Kinematics]]
+- [[Spine Rotation]]
 - [[Props & Dress]]
 - [[Extremity Rotation]]
 - [[Controls Visibility]]
