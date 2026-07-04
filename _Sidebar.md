@@ -12,6 +12,7 @@
 - [[Base Body Texture and Model]]
 - [[Body Damage]]
 - [[Adding Clothing Items]]
+- [[Hair]]
 - [[Applying Outfits]]
 - [[Shading]]
 ## [[Future Work]]
