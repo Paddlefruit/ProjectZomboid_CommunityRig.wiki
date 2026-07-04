@@ -11,7 +11,7 @@
 - [[Getting Assets]]
 - [[Base Body Texture and Model]]
 - [[Body Damage]]
-- [[Adding Clothing Items]]
+- [[Adding and Editing Clothing Items]]
 - [[Hair]]
 - [[Applying Outfits]]
 - [[Shading]]
