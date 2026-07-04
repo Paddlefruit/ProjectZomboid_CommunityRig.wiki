@@ -13,4 +13,5 @@
 - [[Adding Clothing Items]]
 - [[Applying Outfits]]
 - [[Shading]]
- 
+## [[Future Work]]
+## [[Known Issues]]
