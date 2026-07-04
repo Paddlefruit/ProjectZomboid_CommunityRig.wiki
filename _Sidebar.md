@@ -1,7 +1,6 @@
 # [[Overview]]
 
 ## [[Animation]]
-
-- [[Head Rotation}}
+- [[Head Rotation]]
 
 ## [[Rendering]]
