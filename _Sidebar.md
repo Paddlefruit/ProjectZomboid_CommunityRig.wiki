@@ -1,5 +1,5 @@
 # [[Overview]]
 
-## - [[Animation]]
+## * [[Animation]]
 
-## - [[Rendering]]
+## * [[Rendering]]
