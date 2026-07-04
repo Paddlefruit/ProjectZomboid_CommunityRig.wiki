@@ -9,7 +9,7 @@
 - [[Exporting Animations]]
 # [[Rendering]]
 - [[Getting Assets]]
-- [[Base Body Texture]]
+- [[Base Body Texture and Model]]
 - [[Body Damage]]
 - [[Adding Clothing Items]]
 - [[Applying Outfits]]
