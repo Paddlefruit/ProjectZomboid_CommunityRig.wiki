@@ -12,9 +12,14 @@ You can also set the chance that an injury will be replaced by a bandage, and an
 <img width="1080" height="432" alt="BodyInjuries" src="https://github.com/user-attachments/assets/3e445805-0149-4634-99f5-db1c19d04eda" />
 
 ## Zombie Injuries
+
+<img align="right" width="720" height="453" alt="ZombieInjuries" src="https://github.com/user-attachments/assets/34d0d293-3447-4f33-ac46-313801ea9a67" />
+
 Zombies can randomly have more gruesome injuries on their body. These injuries aren't linked to a specific body part, so you can add as many as you want.
 
 There is a randomization option for how many zombie injuries to put on the body.
+
+<br clear="right" />
 
 ## Bloodiness and Dirtiness
 As you go around whacking zombies, your character will get more and more bloody and dirty on different parts of their body.
