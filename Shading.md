@@ -4,6 +4,16 @@ Editing any of these properties will be reflected on all existing models attache
 
 ## Emission Shading (Unshaded)
 
+By default, the rig uses an Emission shader, which can be considered as 'unshaded'. It's similar to how it looks in game. 
+
+>[!TIP]
+>To have Blender roughly match the same color space that Project Zomboid uses, it is recommended to change Blender's color space to 'Standard' when using an Emission based workflow. The option can be found in the 'Color Management' panel in the 'Render' tab in the Properties Editor.
+><img width="397" height="440" alt="ColorSpace" src="https://github.com/user-attachments/assets/0b8619f4-d67d-4100-9bc5-c261912b311b" />
+><img width="540" height="270" alt="ColorSpaceExample" src="https://github.com/user-attachments/assets/0e6f116e-fa4d-4130-8c76-06343cd0f008" />
+
+
+You can edit the strength of the emission shader, which can be used to indicate if the character is in a darker or a brighter area.
+
 <img width="720" height="430" alt="EmissionShader" src="https://github.com/user-attachments/assets/c1316a5e-a4e1-40db-aff6-cf8c1caa8a0e" />
 
 ## PBR Shading
