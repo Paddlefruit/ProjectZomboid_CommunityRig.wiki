@@ -33,7 +33,7 @@ When making a custom shader group for the rig, you must make sure that:
 - The first input is a Color input named 'Color'
 - The second input is a Float input named 'Alpha'
 - The first and only output is a Shader output named 'Shader'
-<img width="1336" height="639" alt="BasicShader" src="https://github.com/user-attachments/assets/7c11c3d5-95d4-4bbe-89e1-0c624805e2a9" />
+<img width="900" height="430" alt="BasicShader" src="https://github.com/user-attachments/assets/7c11c3d5-95d4-4bbe-89e1-0c624805e2a9" />
 
 An included example shader node group named 'SHD-Toon' is included, and looks like this:
 
