@@ -9,6 +9,8 @@ There are a few settings for easily randomizing the injuries inflicted on the bo
 
 You can also set the chance that an injury will be replaced by a bandage, and an additional chance that that bandage will be bloody.
 
+<img width="1080" height="432" alt="BodyInjuries" src="https://github.com/user-attachments/assets/3e445805-0149-4634-99f5-db1c19d04eda" />
+
 ## Zombie Injuries
 Zombies can randomly have more gruesome injuries on their body. These injuries aren't linked to a specific body part, so you can add as many as you want.
 
