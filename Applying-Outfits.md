@@ -21,3 +21,5 @@ There are additional options you can choose when applying an outfit. They're sel
     * Whether the random hair color will pull from a list of natural hair colors, or just pull a completely random color
 * The chance of whether a beard will be added (which will only matter if a male outfit is used)
 * Whether to randomly add body damage onto the character (see [[Body Damage]])
+
+You can also choose to apply a random outfit altogether instead of having to select one manually. Try applying the same outfit over and over again to see what changes!
