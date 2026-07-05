@@ -10,6 +10,7 @@
 - [[Exporting Animations]]
 # [[Rendering]]
 - [[Getting Assets]]
+- [[Modded Assets]]
 - [[Base Body Texture and Model]]
 - [[Body Damage]]
 - [[Adding and Editing Clothing Items]]
