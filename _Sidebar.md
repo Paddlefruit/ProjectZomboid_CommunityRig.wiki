@@ -1,10 +1,10 @@
 # [[Home]]
 ## Animation
+- [[Main Controls]]
+- [[Controls Visibility]]
 - [[Head Rotation]]
 - [[Inverse Kinematics]]
-- [[Main Controls]]
 - [[Extremity Rotation]]
-- [[Controls Visibility]]
 - [[Pose Library]]
 - [[Exporting Animations]]
 ## Rendering
