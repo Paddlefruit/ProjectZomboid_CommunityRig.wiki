@@ -45,3 +45,23 @@ The main way to rotate the spine/torso is with CTRL-Chest, which looks like a gr
 <br clear="right" />
 
 <img width="720" height="430" alt="SpineRotation" src="https://github.com/user-attachments/assets/219a9a81-af7f-4914-90d4-bfc2966929bf" />
+
+## Dress
+
+## Fingers
+You can animate small movements in the fingers with these controls. Note that the Project Zomboid model doesn't necessarily do hand rotations vary well, so don't go overboard.
+
+<img width="564" height="462" alt="CTRL-Fingers" src="https://github.com/user-attachments/assets/3692ac40-f911-4347-93e3-eb640f4fb83e" />
+
+
+## Props
+The 'Prop' bones are what Project Zomboid uses to attach things like weapons and items to the character model's hands. 
+
+There are options to have the prop bones parented to the hands (default behavior), to the root, to nothing, or to optionally copy another object in the scene's location (see the look point section in [[Head Rotation]] for more details)
+
+>[!NOTE]
+>The rig currently does not support automatically adding weapons and the like to the player's attachments. For those who are more Blender savvy, look up how to parent a model directly to a bone in the meantime if you must have this behavior.
+
+<img width="573" height="475" alt="CTRL-Prop" src="https://github.com/user-attachments/assets/65fc46a2-c346-4805-af2d-6f3d92d79709" />
+
+## Backpack
