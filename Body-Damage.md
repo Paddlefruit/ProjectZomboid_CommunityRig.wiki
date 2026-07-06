@@ -30,4 +30,6 @@ You can choose the intensity of bloodiness and dirtiness for each body part, as 
 >Because of the way that the dynamic mask textures are generated, it is _heavily_ advised to not drag edit or multi edit bloodiness and dirtiness properties, as it will cause a lot of lag. This will be addressed in the future.
 
 
+<img width="360" height="360" alt="Bloodiness" src="https://github.com/user-attachments/assets/88190aac-e073-448c-aedd-263c167b283e" />
+<img width="360" height="360" alt="Dirtiness" src="https://github.com/user-attachments/assets/06957a9e-b494-41d2-9af2-07589cfe7016" />
 
