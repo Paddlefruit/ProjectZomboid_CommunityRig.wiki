@@ -1,5 +1,33 @@
+## Root
+<img align="right" width="599" height="270" alt="CTRL-Root" src="https://github.com/user-attachments/assets/0d84183d-3ee1-40fc-bacf-2605adc2113a" />
 
-## Spine Rotation
+CTRL-Root is the 'base' of the character. All of the controls will follow along with this bone, unless dictated otherwise.
+
+<br clear="right" />
+
+>[!NOTE]
+>Note that while moving CTRL-Root will __visually__ move the character, it will not __actually__ move the character's evaluated position. See the next section for how to properly do this.
+
+## Translation Data
+<img align="right" width="599" height="270" alt="CTRL-TranslationData" src="https://github.com/user-attachments/assets/2eaff684-85b2-4331-afdd-15727202ef35" />
+
+In Project Zomboid, moving the 'Translation Data' means that your animation will perform in game movement. For instance, a walk animation will move the 'Translation Data' object forwards in front of the player, upon which the game will move them that much in the game.
+
+<br clear="right" />
+
+>[!TIP]
+>Unless intended, it is best to make all interpolation on CTRL-TranslationData movement linear instead of Bezier.
+
+## Pelvis
+<img align="right" width="432" height="350" alt="CTRL-Pelvis" src="https://github.com/user-attachments/assets/a920a730-b6db-4560-8f71-5c0cc5cf563f" />
+
+CTRL-Pelvis is by default the 'core' of the character, and all of the other bones move alongside it. Extremely helpful when used along with inverse kinematics.
+
+<br clear="right" />
+
+<img width="720" height="430" alt="PelvisMovement" src="https://github.com/user-attachments/assets/5f080960-e581-43bb-ba41-d34647f7bbf9" />
+
+## Spine / Chest
 <img align="right" width="432" height="350" alt="CTRL-Chest" src="https://github.com/user-attachments/assets/8ea7595f-44ce-4286-8ea7-1699f2b73938" />
 
 The main way to rotate the spine/torso is with CTRL-Chest, which looks like a green hyperbola near the shoulders/chest.
