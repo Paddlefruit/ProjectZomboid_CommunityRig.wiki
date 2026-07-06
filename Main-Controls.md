@@ -18,6 +18,16 @@ In Project Zomboid, moving the 'Translation Data' means that your animation will
 >[!TIP]
 >Unless intended, it is best to make all interpolation on CTRL-TranslationData movement linear instead of Bezier.
 
+Here is a simple animation that moves CTRL-TranslationData forward over 30 frames (1 second):
+
+<img width="720" height="430" alt="TranslationDataMovement" src="https://github.com/user-attachments/assets/34bec782-4eae-4297-8346-0cc21415db99" />
+
+And here is how Project Zomboid reads that animation and turns it into game movement:
+
+<img width="720" height="430" alt="GameMovement" src="https://github.com/user-attachments/assets/b8f18157-d905-4ff8-b6ad-2eebff784290" />
+
+(Note that there is no player input, the animation is moving the player on its own)
+
 ## Pelvis
 <img align="right" width="432" height="350" alt="CTRL-Pelvis" src="https://github.com/user-attachments/assets/a920a730-b6db-4560-8f71-5c0cc5cf563f" />
 
