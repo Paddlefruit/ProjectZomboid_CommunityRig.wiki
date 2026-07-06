@@ -3,7 +3,6 @@
 - [[Head Rotation]]
 - [[Inverse Kinematics]]
 - [[Main Controls]]
-- [[Props & Dress]]
 - [[Extremity Rotation]]
 - [[Controls Visibility]]
 - [[Pose Library]]
