@@ -6,7 +6,7 @@ CTRL-Root is the 'base' of the character. All of the controls will follow along 
 <br clear="right" />
 
 >[!NOTE]
->Note that while moving CTRL-Root will __visually__ move the entire character, it will not __actually__ move the character's evaluated position. See the next section for how to properly do this.
+>Note that while moving CTRL-Root will __visually__ move the entire character in Project Zomboid, it will not __actually__ move the character's evaluated position. See the next section for how to properly do this.
 
 ## Translation Data
 <img align="right" width="599" height="270" alt="CTRL-TranslationData" src="https://github.com/user-attachments/assets/2eaff684-85b2-4331-afdd-15727202ef35" />
