@@ -1,5 +1,5 @@
 # [[Home]]
-## [[Animation]]
+## Animation
 - [[Head Rotation]]
 - [[Inverse Kinematics]]
 - [[Main Controls]]
@@ -8,7 +8,7 @@
 - [[Controls Visibility]]
 - [[Pose Library]]
 - [[Exporting Animations]]
-## [[Rendering]]
+## Rendering
 - [[Getting Assets]]
 - [[Modded Assets]]
 - [[Base Body Texture and Model]]
