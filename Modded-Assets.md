@@ -28,8 +28,28 @@ Or, if you enable the 'Frockin' Spendor' mods, you can apply some outfits from t
 
 <img width="680" height="348" alt="FrockinShowcase" src="https://github.com/user-attachments/assets/71dbefdc-03de-4884-9b3e-54eb91d98c4e" />
 
-Skin replacements also work. For instance, if using 'Spongie's Classic Retextures':
+Skin replacements also work. For instance, if using 'Spongie's Classic Textures':
 
 <img width="680" height="348" alt="ClassicTextures" src="https://github.com/user-attachments/assets/54af6ee1-abe1-44e4-9035-f5bd4236eb92" />
 
 I'm sure people will be completely responsible with this feature.
+
+## Recommended Mods
+
+### Hair
+* Spongie's Hair
+* Fluffy Hair
+
+### Clothes
+* Medieval Z
+* Frockin' Splendor!
+* Frockin' Splendor! Vol. 2
+* Frockin' Splendor! Vol. 3
+* Frockin' Splendor! Vol. 4
+* Frockin' Splendor! Vol. 5
+* Frockin' Stompers!
+* Frockin' Wiseguys!
+* Frockin' Shirts & Ties
+* Standalone Wearable Towels
+* Spongie's Open Jackets
+* Spongie's Clothes
