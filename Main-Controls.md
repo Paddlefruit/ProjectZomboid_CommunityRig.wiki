@@ -47,6 +47,12 @@ The main way to rotate the spine/torso is with CTRL-Chest, which looks like a gr
 <img width="720" height="430" alt="SpineRotation" src="https://github.com/user-attachments/assets/219a9a81-af7f-4914-90d4-bfc2966929bf" />
 
 ## Dress
+The 'CTRL-Dress' bones exist to help automatically move the dress to be in between the legs, no matter the current rotations and positions of the legs. If need be, the controls can be adjusted on top of the automatic placement.
+
+The dress controls can be parented to the legs (default behavior), to the root (meaning they will no longer move with the legs), or to nothing.
+<img width="406" height="579" alt="CTRL-Dress" src="https://github.com/user-attachments/assets/b2e5aec3-ac2b-48d5-bd73-b8baebdceacc" />
+
+<img width="680" height="406" alt="DressMovement" src="https://github.com/user-attachments/assets/df54dede-0df0-4be7-a633-dea846a11e7e" />
 
 ## Fingers
 You can animate small movements in the fingers with these controls. Note that the Project Zomboid model doesn't necessarily do hand rotations vary well, so don't go overboard.
@@ -65,3 +71,10 @@ There are options to have the prop bones parented to the hands (default behavior
 <img width="573" height="475" alt="CTRL-Prop" src="https://github.com/user-attachments/assets/65fc46a2-c346-4805-af2d-6f3d92d79709" />
 
 ## Backpack
+CTRL-Backpack is used to move, as you may have guessed, the backpack. This is a fairly niche control, but can add some depth to more dynamic animations to make the backpack rustle around.
+
+<img width="432" height="460" alt="CTRL-Backpack" src="https://github.com/user-attachments/assets/c1308b46-588b-418c-81a2-2c5bd1cff1f2" />
+
+<img width="680" height="406" alt="BackpackMovement" src="https://github.com/user-attachments/assets/56d98e4e-ca0e-4e12-900f-9304fa19fdb6" />
+
+
