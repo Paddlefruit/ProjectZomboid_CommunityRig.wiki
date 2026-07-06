@@ -38,18 +38,38 @@ I'm sure people will be completely responsible with this feature.
 
 ### Hair
 * Spongie's Hair
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=2463184726
 * Fluffy Hair
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=2447729538
 
 ### Clothes
 * Medieval Z
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3661164291
 * Frockin' Splendor!
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3307376332
 * Frockin' Splendor! Vol. 2
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3411888105
 * Frockin' Splendor! Vol. 3
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3431256608
 * Frockin' Splendor! Vol. 4
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3475347500
 * Frockin' Splendor! Vol. 5
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3635394848
 * Frockin' Stompers!
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3736813592
 * Frockin' Wiseguys!
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3538760023
 * Frockin' Shirts & Ties
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3453676250
 * Standalone Wearable Towels
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3203159242
 * Spongie's Open Jackets
-* Spongie's Clothes
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=2812326159
+* Spongie's Clothing
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=2684285534
+
+### Retextures
+* Spongie's Classic Textures
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=2467893966
+* Spongie's Retexture
+  * https://steamcommunity.com/sharedfiles/filedetails/?id=3340255334
