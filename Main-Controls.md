@@ -6,7 +6,7 @@ CTRL-Root is the 'base' of the character. All of the controls will follow along 
 <br clear="right" />
 
 >[!NOTE]
->Note that while moving CTRL-Root will __visually__ move the character, it will not __actually__ move the character's evaluated position. See the next section for how to properly do this.
+>Note that while moving CTRL-Root will __visually__ move the entire character, it will not __actually__ move the character's evaluated position. See the next section for how to properly do this.
 
 ## Translation Data
 <img align="right" width="599" height="270" alt="CTRL-TranslationData" src="https://github.com/user-attachments/assets/2eaff684-85b2-4331-afdd-15727202ef35" />
@@ -30,7 +30,7 @@ CTRL-Pelvis is by default the 'core' of the character, and all of the other bone
 ## Spine / Chest
 <img align="right" width="432" height="350" alt="CTRL-Chest" src="https://github.com/user-attachments/assets/8ea7595f-44ce-4286-8ea7-1699f2b73938" />
 
-The main way to rotate the spine/torso is with CTRL-Chest, which looks like a green hyperbola near the shoulders/chest.
+The main way to rotate the spine/torso is with CTRL-Chest, which looks like a green hyperbola near the shoulders/chest. Further adjustments can be made with the two 'CTRL-Spine' controls, but it is recommended only to use them when you really need to force a certain pose.
 
 <br clear="right" />
 
