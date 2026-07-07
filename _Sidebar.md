@@ -8,6 +8,7 @@
 - [[Extremity Rotation]]
 - [[Pose Library]]
 - [[Exporting Animations]]
+- [[Hot Reloading]]
 ## Rendering
 - [[Getting Assets]]
 - [[Modded Assets]]
