@@ -4,7 +4,7 @@ The rig Blend file comes with a small assortment of Pose Assets to quickly pose 
 
 To apply the pose, simply click on it.
 
-<img width="680" height="587" alt="PoseAssets" src="https://github.com/user-attachments/assets/c1c9d36a-fad9-4c32-96ed-06fe702aa329" />
+<img width="600" height="587" alt="PoseAssets" src="https://github.com/user-attachments/assets/c1c9d36a-fad9-4c32-96ed-06fe702aa329" />
 
 >[!NOTE]
 >If you wish to apply the entire pose to the character, make sure that NO controls are selected. If you have any controls selected, the pose will only be applied to those controls
