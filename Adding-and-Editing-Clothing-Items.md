@@ -6,6 +6,9 @@ The main way of quickly adding clothes would be through [[Applying Outfits]], bu
 
 <img width="680" height="406" alt="AddClothing" src="https://github.com/user-attachments/assets/616b5204-e481-4ef0-ae57-82541acb2b03" />
 
+>[!TIP]
+>There are a LOT of clothing items, so it is recommended to search for the rough term of the item you are looking for; the clothing items have the same names as they do in game, so you can look up the specific item in Zomboid then input that here. 
+
 ## Editing Clothes
 
 There are three main categories of clothing items that the rig has:
