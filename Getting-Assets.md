@@ -20,6 +20,9 @@ To have Blender parse all of the assets we need:
 6. In the 'Assets' subpanel, click on 'Parse All Assets'
     1. This will take a moment depending on your machine specs. Blender hasn't crashed!
 
+>[!NOTE]
+>Be aware that the data for the parsed assets is stored on the Blender scene. Meaning, if you are using multiple Blender scenes inside of the same file, you will have to do this process for each scene.
+
 Once these steps are complete, you can begin using the 'Model' panel in the rig UI.
 
  
