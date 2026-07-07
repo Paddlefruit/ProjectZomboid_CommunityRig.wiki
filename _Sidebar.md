@@ -1,4 +1,5 @@
 # [[Home]]
+- [[The Rig Panel]]
 ## Animation
 - [[Main Controls]]
 - [[Controls Visibility]]
