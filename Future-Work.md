@@ -6,6 +6,7 @@ In order of importance (the top being most important), these are the features pl
 - Clothing tints on clothing that supports it
 - Tshirt decals
 - Easy ability to duplicate the rig in the same scene
+- Improvements to 'undoing' actions
 - Clothing damage (holes, patches)
 - Body Locations (hide some models if other models should hide them, make shoes always go over socks, etc.)
 - Cleanup the UI and the script
