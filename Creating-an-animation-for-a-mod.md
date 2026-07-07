@@ -9,6 +9,8 @@ If your animations are animated at framerates lower or higher than 30 FPS, they 
 ### Creating an Action
 In the Dope Sheet editor, select the Action Editor mode. Then, click the '+ New' button to create our action, and name it.
 
+<img width="864" height="244" alt="ActionEditorPreAction" src="https://github.com/user-attachments/assets/60731c9a-1a5d-4285-8f71-22aaee184ada" />
+
 >[!TIP]
 >It is highly recommended to stick to the vanilla naming scheme for your animation named. For example, all animations for the player begin with 'Bob_', and all animations that the zombies use begin with 'Zombie_'. So, if you want to create an attack with a yoyo or something, name it 'Bob_AttackYoyo' or something similar.
 
