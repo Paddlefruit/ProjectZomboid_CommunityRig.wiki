@@ -22,3 +22,4 @@
 - [[Creating an animation for a mod]]
 ## [[Future Work]]
 ## [[Known Issues]]
+## [[Legal]]
