@@ -11,6 +11,9 @@ If you're curious, you can see the chances for each clothing item an outfit has 
 
 Some outfits are specified to use some random generic clothing as a base, which is signified by the 'Random Top' or 'Random Pants' booleans.
 
+>[!TIP]
+>Functionality to automatically place some body textures on top of others has not been implemented yet. You may notice that applying an outfit often places the socks in front of the shoes or has an undershirt on top of an overshirt. See [[Adding and Editing Clothing Items]] for how to fix this.
+
 ## Randomization
 
 There are additional options you can choose when applying an outfit. They're self explanatory, but you can choose:
