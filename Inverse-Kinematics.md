@@ -55,3 +55,12 @@ Or they can be parented to the calculated position of the middle of the limb (th
 <img width="680" height="406" alt="IKPoleElbowParent" src="https://github.com/user-attachments/assets/9134a8b8-0e17-4b70-95dc-981368bcb42f" />
 
 There are also two settings for quickly assigning the parent type for all of the respective controls, instead of needing to manually set them all.
+
+## IK / FK Snapping
+This rig allows you to 'snap' between the two kinematics systems; for example, you can pose the left arm in forward kinematics, press the 'Snap IK to FK' button in the rig UI, and then the inverse kinematics controls will position themselves to match the position of the forward kinematics control
+
+<img width="680" height="348" alt="IKFKSnap" src="https://github.com/user-attachments/assets/7106dd2e-3550-4394-aba8-8b7a571f880b" />
+
+If 'Auto Switch Kinematics on Snap' is enabled, the IK/FK toggle will automatically switch to whatever kinematics context was snapped to.
+
+If 'Auto Key Snaps' is enabled, a keyframe on the current frame and one on the previous frame will be added that instantly perform the transition in the animation. 
