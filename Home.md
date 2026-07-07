@@ -1,4 +1,4 @@
-The Project Zomboid Community rig is a fully featured modern Blender 5.0+ rig of the Project Zomboid human character, created by Paddlefruit. 
+The Project Zomboid Community rig is a fully featured modern Blender 5.1+ rig of the Project Zomboid human character, created by Paddlefruit. 
 
 The main features provided include:
 * Inverse Kinematics w/ switching and snapping
