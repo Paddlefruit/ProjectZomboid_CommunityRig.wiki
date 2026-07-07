@@ -1,0 +1,1 @@
+Project Zomboid supports 'hot reloading', meaning that when an animation file gets updated, it will reflect those changes in game without needing to reload the game. This is extremely useful in tandem with the one-click export functionality, as it means you can update your animation in Blender, press the export button, and see the changes in Project Zomboid immediately!
