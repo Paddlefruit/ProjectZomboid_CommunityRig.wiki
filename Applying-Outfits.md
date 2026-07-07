@@ -3,6 +3,9 @@ An 'outfit' is a collection of possibilities for clothing items used by the game
 
 <img width="720" height="430" alt="OutfitShowcase" src="https://github.com/user-attachments/assets/562706f3-e65f-4939-bf05-78417b3000d6" />
 
+>[!TIP]
+>Functionality to automatically place some body textures on top of others has not been implemented yet. You may notice that applying an outfit often places the socks in front of the shoes or has an undershirt on top of an overshirt. See [[Adding and Editing Clothing Items]] for how to fix this.
+
 ## Clothing Chances
 
 If you're curious, you can see the chances for each clothing item an outfit has in the 'Assets' subpanel in the 'Zomboid Assets' panel in the Properties Editor. For instance, here are the chances for the male 'Chef' outfit:
@@ -10,9 +13,6 @@ If you're curious, you can see the chances for each clothing item an outfit has 
 <img width="411" height="898" alt="OutfitChances" src="https://github.com/user-attachments/assets/472601dc-9a59-4c69-8d1c-8936d3bceaf7" />
 
 Some outfits are specified to use some random generic clothing as a base, which is signified by the 'Random Top' or 'Random Pants' booleans.
-
->[!TIP]
->Functionality to automatically place some body textures on top of others has not been implemented yet. You may notice that applying an outfit often places the socks in front of the shoes or has an undershirt on top of an overshirt. See [[Adding and Editing Clothing Items]] for how to fix this.
 
 ## Randomization
 
