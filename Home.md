@@ -6,6 +6,7 @@ The main features provided include:
 * Animation exporting to Project Zomboid
 * Fully custom rig UI
 * Direct importing of Project Zomboid assets
+* Direct importing of modded assets
 * Body texture systems
 * Preset and custom shading systems
 * ...and more!
